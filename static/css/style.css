@@ -351,7 +351,7 @@ img { max-width: 100%; height: auto; }
 .publication-toggles { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 1rem; font-size: 0.9rem; }
 .publication-toggles label { cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; }
 
-.verse { display: grid; grid-template-columns: 3fr 2fr; gap: 0 2rem; margin: 1.75rem 0 1rem; }
+.verse { display: grid; grid-template-columns: 2fr 3fr; gap: 0 2rem; margin: 1.75rem 0 1rem; }
 .verse-de p:last-child, .verse-he p:last-child { margin-bottom: 0; }
 .verse-he { font-family: 'Noto Serif Hebrew', serif; font-size: 1.12rem; line-height: 1.9; text-align: right; }
 .verse-source { grid-column: 1 / -1; font-size: 0.8rem; font-style: italic; color: var(--text-muted); text-align: right; }
@@ -376,6 +376,18 @@ sup.fn a { text-decoration: none; color: var(--lehre-accent); padding: 0 0.1em; 
 .publication.hide-commentary .commentary,
 .publication.hide-footnotes .footnotes,
 .publication.hide-footnotes sup.fn { display: none; }
+
+.glossar-alpha { display: flex; flex-wrap: wrap; gap: 0.4rem 0.75rem; margin: 1rem 0 1.5rem; padding: 0.6rem 0.85rem; background: var(--lehre-bg); border: 1px solid var(--border); border-radius: var(--radius); font-size: 0.9rem; font-weight: 600; }
+.glossar-alpha a { text-decoration: none; color: var(--lehre-accent); }
+.glossar-alpha a:hover { text-decoration: underline; }
+.glossar-letter { margin-top: 2rem; padding-bottom: 0.25rem; border-bottom: 1px solid var(--border); color: var(--lehre-accent); }
+.glossar-list { margin: 0.75rem 0 1.5rem; }
+.glossar-list dt { font-weight: 700; margin-top: 1rem; }
+.glossar-he { font-family: 'Noto Serif Hebrew', serif; direction: rtl; unicode-bidi: isolate; font-weight: 400; color: var(--text-muted); margin-inline-start: 0.45rem; }
+.glossar-list dd { margin: 0.2rem 0 0; }
+.glossar-refs { font-size: 0.85rem; color: var(--text-muted); margin-inline-start: 0.35rem; }
+.glossar-refs a { color: var(--lehre-accent); text-decoration: none; }
+.glossar-refs a:hover { text-decoration: underline; }
 
 /* ── Responsive ── */
 @media (max-width: 640px) {

@@ -5,6 +5,7 @@
 
   Per book:    /publikationen/<slug>/            (kind section, table of contents)
   Per chapter: /publikationen/<slug>/<chapter>/  (kind page)
+  Glossar:     /publikationen/<slug>/glossar/    (kind page, when present)
 
   build.list = local keeps chapters out of site.RegularPages, so they do not
   appear under "Neueste Beiträge" or in the site-wide RSS feed. All three
@@ -29,6 +30,17 @@
       "dates" (dict "date" $updated "lastmod" $updated)
       "build" (dict "list" "local" "render" "always" "publishResources" true)
       "params" (dict "publication" $book.slug "chapter" .)
+    ) }}
+  {{ end }}
+  {{ if gt (len $book.glossary) 0 }}
+    {{ $.AddPage (dict
+      "path" (printf "%s/glossar" $book.slug)
+      "kind" "page"
+      "title" "Glossar"
+      "weight" (add (len $book.chapters) 1)
+      "dates" (dict "date" $updated "lastmod" $updated)
+      "build" (dict "list" "local" "render" "always" "publishResources" true)
+      "params" (dict "publication" $book.slug "special" "glossar")
     ) }}
   {{ end }}
 {{ end }}

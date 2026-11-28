@@ -1,61 +1,157 @@
 {{ define "main" }}
 {{ $c := .Params.chapter }}
+{{ $special := .Params.special }}
 {{ $book := index hugo.Data.publikationen .Params.publication }}
+{{ $bookRel := .Parent.RelPermalink }}
 {{ $pages := .Parent.Pages.ByWeight }}
+{{ $isWer := and $c (eq $c.slug "wer-ist-wer") (gt (len $book.wer_ist_wer) 0) }}
+{{ $isGlossar := eq $special "glossar" }}
+
+{{ $scratch := newScratch }}
+{{ $scratch.Set "hasVerses" false }}
+{{ $scratch.Set "hasComm" false }}
+{{ $scratch.Set "hasFn" false }}
+{{ if and $c (not $isWer) (not $isGlossar) }}
+  {{ range $c.blocks }}
+    {{ if eq .type "verse" }}{{ $scratch.Set "hasVerses" true }}{{ end }}
+    {{ if eq .type "commentary" }}{{ $scratch.Set "hasComm" true }}{{ end }}
+  {{ end }}
+  {{ if or (gt (len $c.footnotes.de) 0) (gt (len $c.footnotes.he) 0) }}
+    {{ $scratch.Set "hasFn" true }}
+  {{ end }}
+{{ end }}
+{{ $showToggles := or ($scratch.Get "hasVerses") ($scratch.Get "hasComm") ($scratch.Get "hasFn") }}
+
 <article class="post publication" id="publication">
   <header class="post-header">
     <div class="post-meta">
       <span class="post-section-badge badge-lehre">Publikation</span>
-      <a href="{{ .Parent.RelPermalink }}">{{ $book.title }}</a>
+      <a href="{{ $bookRel }}">{{ $book.title }}</a>
     </div>
     <h1>{{ .Title }}</h1>
     {{ partial "publication-status.html" $book }}
 
-    <div class="publication-toggles" role="group" aria-label="Anzeige">
-      <label><input type="checkbox" data-hide="hebrew" checked> Original</label>
-      <label><input type="checkbox" data-hide="commentary" checked> Kommentar</label>
-      <label><input type="checkbox" data-hide="footnotes" checked> Anmerkungen</label>
-    </div>
+    {{ if $showToggles }}
+      <div class="publication-toggles" role="group" aria-label="Anzeige">
+        {{ if $scratch.Get "hasVerses" }}<label><input type="checkbox" data-hide="hebrew" checked> Original</label>{{ end }}
+        {{ if $scratch.Get "hasComm" }}<label><input type="checkbox" data-hide="commentary" checked> Kommentar</label>{{ end }}
+        {{ if $scratch.Get "hasFn" }}<label><input type="checkbox" data-hide="footnotes" checked> Anmerkungen</label>{{ end }}
+      </div>
+    {{ end }}
   </header>
 
   <div class="post-content publication-text">
-    {{ range $c.blocks }}
-      {{ if eq .type "verse" }}
-        <div class="verse">
-          <div class="verse-de">{{ $.RenderString (dict "display" "block") .german }}</div>
-          <div class="verse-he" lang="he" dir="rtl">{{ $.RenderString (dict "display" "block") .hebrew }}</div>
-          {{ with .source }}<p class="verse-source">{{ . }}</p>{{ end }}
-        </div>
-      {{ else if eq .type "commentary" }}
-        <aside class="commentary" aria-label="Kommentar">{{ $.RenderString (dict "display" "block") .text }}</aside>
-      {{ else if eq .type "heading" }}
-        {{ $level := add .level 0 | math.Max 2 | math.Min 4 }}
-        {{ printf "<h%d>%s</h%d>" (int $level) ($.RenderString .text) (int $level) | safeHTML }}
-      {{ else }}
-        <div class="block-{{ .type }}">{{ $.RenderString (dict "display" "block") .text }}</div>
+    {{ if $isGlossar }}
+      {{ $idxMap := dict }}
+      {{ range $book.index }}
+        {{ if gt (len .sections) 0 }}
+          {{ $idxMap = merge $idxMap (dict .term .sections) }}
+        {{ end }}
       {{ end }}
-    {{ end }}
 
-    {{ with $c.footnotes.de }}
-      <section class="footnotes footnotes-de" aria-label="Anmerkungen">
-        <h2>Anmerkungen</h2>
-        <ul>
-          {{ range . }}
-            <li id="fn-de-{{ .n }}"><span class="fn-key">{{ .key }}</span> {{ $.RenderString .text }} <a href="#ref-de-{{ .n }}" class="fn-back" aria-label="Zurück zum Text">↩</a></li>
-          {{ end }}
-        </ul>
-      </section>
-    {{ end }}
+      {{ $letters := slice }}
+      {{ $lastL := "" }}
+      {{ range $book.glossary }}
+        {{ $ch := substr .term 0 1 | upper }}
+        {{ if eq $ch "Ä" }}{{ $ch = "A" }}{{ else if eq $ch "Ö" }}{{ $ch = "O" }}{{ else if eq $ch "Ü" }}{{ $ch = "U" }}{{ end }}
+        {{ if ne $ch $lastL }}
+          {{ $letters = $letters | append $ch }}
+          {{ $lastL = $ch }}
+        {{ end }}
+      {{ end }}
 
-    {{ with $c.footnotes.he }}
-      <section class="footnotes footnotes-he" aria-label="Anmerkungen im Original">
-        <h2>Anmerkungen im Original</h2>
-        <ul lang="he" dir="rtl">
-          {{ range . }}
-            <li id="fn-he-{{ .n }}"><span class="fn-key">{{ .key }}</span> {{ $.RenderString .text }} <a href="#ref-he-{{ .n }}" class="fn-back" aria-label="Zurück zum Text">↩</a></li>
+      {{ if gt (len $letters) 0 }}
+        <nav class="glossar-alpha" aria-label="Buchstaben">
+          {{ range $letters }}
+            <a href="#buchstabe-{{ . }}">{{ . }}</a>
           {{ end }}
-        </ul>
-      </section>
+        </nav>
+      {{ end }}
+
+      {{ $curL := "" }}
+      {{ range $book.glossary }}
+        {{ $ch := substr .term 0 1 | upper }}
+        {{ if eq $ch "Ä" }}{{ $ch = "A" }}{{ else if eq $ch "Ö" }}{{ $ch = "O" }}{{ else if eq $ch "Ü" }}{{ $ch = "U" }}{{ end }}
+        {{ if ne $ch $curL }}
+          {{ if ne $curL "" }}</dl>{{ end }}
+          <h2 id="buchstabe-{{ $ch }}" class="glossar-letter">{{ $ch }}</h2>
+          <dl class="glossar-list">
+          {{ $curL = $ch }}
+        {{ end }}
+        <dt>
+          <span class="glossar-term">{{ .term }}</span>
+          {{ with .hebrew }}<span class="glossar-he" lang="he" dir="rtl">{{ . }}</span>{{ end }}
+        </dt>
+        <dd>
+          {{ $.RenderString .definition }}
+          {{ with index $idxMap .term }}
+            <span class="glossar-refs">({{ range $i, $s := . }}{{ if $i }}, {{ end }}<a href="{{ printf "%s%s/" $bookRel (cond (eq $s "Titel") "title" (lower $s)) }}">{{ $s }}</a>{{ end }})</span>
+          {{ end }}
+        </dd>
+      {{ end }}
+      {{ if ne $curL "" }}</dl>{{ end }}
+
+    {{ else if $isWer }}
+      {{ $curGroup := "" }}
+      {{ $openList := false }}
+      {{ range $book.wer_ist_wer }}
+        {{ if ne .group $curGroup }}
+          {{ if $openList }}</dl>{{ end }}
+          <h2>{{ .group }}</h2>
+          <dl class="glossar-list">
+          {{ $curGroup = .group }}
+          {{ $openList = true }}
+        {{ else if not $openList }}
+          <dl class="glossar-list">
+          {{ $openList = true }}
+        {{ end }}
+        <dt>
+          <span class="glossar-term">{{ .term }}</span>
+          {{ with .hebrew }}<span class="glossar-he" lang="he" dir="rtl">{{ . }}</span>{{ end }}
+        </dt>
+        <dd>{{ $.RenderString .definition }}</dd>
+      {{ end }}
+      {{ if $openList }}</dl>{{ end }}
+
+    {{ else }}
+      {{ range $c.blocks }}
+        {{ if eq .type "verse" }}
+          <div class="verse">
+            <div class="verse-he" lang="he" dir="rtl">{{ $.RenderString (dict "display" "block") .hebrew }}</div>
+            <div class="verse-de">{{ $.RenderString (dict "display" "block") .german }}</div>
+            {{ with .source }}<p class="verse-source">{{ . }}</p>{{ end }}
+          </div>
+        {{ else if eq .type "commentary" }}
+          <aside class="commentary" aria-label="Kommentar">{{ $.RenderString (dict "display" "block") .text }}</aside>
+        {{ else if eq .type "heading" }}
+          {{ $level := add .level 0 | math.Max 2 | math.Min 4 }}
+          {{ printf "<h%d>%s</h%d>" (int $level) ($.RenderString .text) (int $level) | safeHTML }}
+        {{ else }}
+          <div class="block-{{ .type }}">{{ $.RenderString (dict "display" "block") .text }}</div>
+        {{ end }}
+      {{ end }}
+
+      {{ with $c.footnotes.de }}
+        <section class="footnotes footnotes-de" aria-label="Anmerkungen">
+          <h2>Anmerkungen</h2>
+          <ul>
+            {{ range . }}
+              <li id="fn-de-{{ .n }}"><span class="fn-key">{{ .key }}</span> {{ $.RenderString .text }} <a href="#ref-de-{{ .n }}" class="fn-back" aria-label="Zurück zum Text">↩</a></li>
+            {{ end }}
+          </ul>
+        </section>
+      {{ end }}
+
+      {{ with $c.footnotes.he }}
+        <section class="footnotes footnotes-he" aria-label="Anmerkungen im Original">
+          <h2>Anmerkungen im Original</h2>
+          <ul lang="he" dir="rtl">
+            {{ range . }}
+              <li id="fn-he-{{ .n }}"><span class="fn-key">{{ .key }}</span> {{ $.RenderString .text }} <a href="#ref-he-{{ .n }}" class="fn-back" aria-label="Zurück zum Text">↩</a></li>
+            {{ end }}
+          </ul>
+        </section>
+      {{ end }}
     {{ end }}
   </div>
 
@@ -68,6 +164,7 @@
   </footer>
 </article>
 
+{{ if $showToggles }}
 <script>
   // Anzeige-Schalter; die Wahl bleibt für alle Abschnitte erhalten.
   (function () {
@@ -85,4 +182,5 @@
     });
   })();
 </script>
+{{ end }}
 {{ end }}

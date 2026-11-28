@@ -161,6 +161,7 @@
       {{ with $pages.Next . }}<a href="{{ .RelPermalink }}" class="post-nav-prev">&larr; {{ .Title }}</a>{{ end }}
       {{ with $pages.Prev . }}<a href="{{ .RelPermalink }}" class="post-nav-next">{{ .Title }} &rarr;</a>{{ end }}
     </nav>
+    {{ partial "publication-copyright.html" (dict "book" $book "page" .) }}
   </footer>
 </article>
 

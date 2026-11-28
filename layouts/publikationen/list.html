@@ -20,6 +20,10 @@
       {{ end }}
     </ol>
   </nav>
+
+  <div class="publication-copyright-section">
+    {{ partial "publication-copyright.html" (dict "book" $book "page" $) }}
+  </div>
 {{ else }}
   {{/* ── Übersicht aller Publikationen ── */}}
   <section class="section-header section-lehre">

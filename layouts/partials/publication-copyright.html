@@ -1,0 +1,9 @@
+{{/* Copyright / Impressum einer Publikation. Kontext: dict "book" $book "page" . */}}
+{{ with .book.impressum }}
+<aside class="publication-copyright" aria-label="Impressum und Urheberrecht">
+  <h2>Impressum &amp; Urheberrecht</h2>
+  <div class="publication-copyright-body">
+    {{ $.page.RenderString (dict "display" "block") . }}
+  </div>
+</aside>
+{{ end }}

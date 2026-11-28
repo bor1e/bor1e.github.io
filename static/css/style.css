@@ -389,6 +389,13 @@ sup.fn a { text-decoration: none; color: var(--lehre-accent); padding: 0 0.1em; 
 .glossar-refs a { color: var(--lehre-accent); text-decoration: none; }
 .glossar-refs a:hover { text-decoration: underline; }
 
+.publication-copyright-section { max-width: var(--max-width); margin: 2rem auto 0; padding: 0 1.5rem; }
+.publication-copyright { margin-top: 2rem; padding: 1.1rem 1.35rem; background: var(--lehre-bg); border: 1px solid var(--border); border-radius: var(--radius); font-size: 0.9rem; line-height: 1.6; color: var(--text-muted); }
+.publication-copyright-section .publication-copyright { margin-top: 0; }
+.publication-copyright h2 { font-size: 1rem; color: var(--text); margin: 0 0 0.65rem; }
+.publication-copyright-body p { margin: 0 0 0.65rem; }
+.publication-copyright-body p:last-child { margin-bottom: 0; }
+
 /* ── Responsive ── */
 @media (max-width: 640px) {
   html { font-size: 16px; }

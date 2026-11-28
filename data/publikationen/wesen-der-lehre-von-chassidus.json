@@ -7,9 +7,9 @@
  "author": "Der Lubawitscher Rebbe, Rabbi Menachem M. Schneerson",
  "description": "Kuntres des Rebben zum 19. Kislew 5726 (1965): was Chassidus ist, was sie der Tora hinzufügt und warum gerade sie das Kommen des Maschiach beschleunigt. Hebräisches Original, deutsche Übersetzung, Kommentar und Anmerkungen.",
  "status": "Arbeitsübersetzung, laufend überarbeitet",
- "version": "2.6.0 · r93 · 22f7ae8",
- "commit": "22f7ae8a05d474eb47cdf734d18be94e480455eb",
- "exported": "2026-11-28T23:35:00Z",
+ "version": "2.6.0 · r95 · 9e7f56d",
+ "commit": "9e7f56d7b6f19ef835f483ed9eb3dcb10971b9d8",
+ "exported": "2026-11-28T23:49:05Z",
  "chapters": [
   {
    "slug": "vorwort",
@@ -6274,5 +6274,6 @@
    "see": null,
    "see_also": []
   }
- ]
+ ],
+ "impressum": "© Copyright für den hebräischen Originaltext:  \nKehot Publishing Society,  \n770 Eastern Parkway,  \nNew York\n\n© Copyright für die deutschsprachige Ausgabe:  \nChabad Lubawitsch Mittelfranken e.V.\n\nIns Deutsche übertragen: Elijahu Borodin  \nFragen und Anregungen: elyahu.de@gmail.com\n\nVerwendung ist erwünscht! Vervielfältigung bedarf des  \nschriftlichen Einverständnisses der Rechteinhaber."
 }

@@ -91,20 +91,13 @@ Jedes Werkzeug hat klare Grenzen.
 
 **Lass es weg**, wenn alle Beteiligten ohnehin GitHub Reviews lesen, wenn es um weniger als acht Fragen geht (ein kurzer Call ist schneller) oder wenn ihr eine revisionssichere Compliance-Signatur mit Benutzerauthentifizierung braucht (Rollen in Clarifier sind bewusst selbstdeklarativ ohne Login).
 
-## In 60 Sekunden ausprobieren
+## Lust auf einen kurzen Online-Kaffee?
 
-Voraussetzung ist nur **Node.js 20+** — keine Installation, null npm-Abhängigkeiten:
+Du willst sehen, wie sich so eine HTML-Klärungsseite im echten Browser anfühlt? Klick dich direkt durch die [interaktiven Live-Demos](https://bor1e.github.io/clarifier/) oder schau ins [GitHub-Repository](https://github.com/bor1e/clarifier) (`Zero Install` mit Node.js 20+).
 
-```bash
-# 1. Offene Punkte aus plan.md, Spec Kit spec.md oder OpenSpec proposal.md extrahieren
-npx github:bor1e/clarifier init pfad/zur/spec.md --lang de --out-dir klaerung
+Ihr steckt bei euch genau zwischen Dev-Spec und Fachbereich fest — oder wollt Clarifier an einem konkreten Beispiel durchsprechen? Meld dich gerne auf einen kurzen Austausch:
 
-# 2. Optionen/RACI prüfen und eine Offline-HTML-Datei bauen
-npx github:bor1e/clarifier build klaerung/context.json klaerung/spec.json -o klaerung/offene-punkte.html
-
-# 3. Rückläufe (HTML, Text-Replies oder CLR1:-Code) in einen AI-fähigen Spec-Patch mergen
-npx github:bor1e/clarifier merge --copilot-prompt klaerung/offene-punkte.html antwort-fachbereich.html
-```
+**[Hier direkt einen Online-Kaffee buchen](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1Mf3n3Qrm55_ojnhOqnW_GV6ofis9b0zOOZzhkNqeEiv9SxXrI-1dljc0q6HLCsenhgxhui9qe)**
 
 Wenn du den größeren Rahmen sehen willst, wie Fachseite und AI ohne Stille-Post-Verluste zusammenarbeiten, passt dieser Artikel direkt davor: [BA-Autonomie — Fachseite steuert, AI setzt um, Dev sichert ab](/tech/ba-autonomie/).
 
@@ -114,4 +107,5 @@ Die Entwicklung liefert die Spec. Clarifier liefert das HTML. BA, RE und PO lief
 
 - **GitHub Repository & Doku:** [github.com/bor1e/clarifier](https://github.com/bor1e/clarifier)
 - **Interaktive Live-Demos (DE & EN):** [bor1e.github.io/clarifier](https://bor1e.github.io/clarifier/)
+- **Online-Kaffee buchen:** [Google Calendar Termin](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1Mf3n3Qrm55_ojnhOqnW_GV6ofis9b0zOOZzhkNqeEiv9SxXrI-1dljc0q6HLCsenhgxhui9qe)
 - **Verwandter Beitrag:** [BA-Autonomie — Fachseite steuert, AI setzt um, Dev sichert ab](/tech/ba-autonomie/)

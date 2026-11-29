@@ -7,9 +7,9 @@
  "author": "Der Lubawitscher Rebbe, Rabbi Menachem M. Schneerson",
  "description": "Kuntres des Rebben zum 19. Kislew 5726 (1965): was Chassidus ist, was sie der Tora hinzufügt und warum gerade sie das Kommen des Maschiach beschleunigt. Hebräisches Original, deutsche Übersetzung, Kommentar und Anmerkungen.",
  "status": "Arbeitsübersetzung, laufend überarbeitet",
- "version": "2.6.0 · r95 · 9e7f56d",
- "commit": "9e7f56d7b6f19ef835f483ed9eb3dcb10971b9d8",
- "exported": "2026-11-28T23:49:05Z",
+ "version": "2.6.0 · r96 · 30e0cf8",
+ "commit": "30e0cf8540df67fede08f63b6a3e92a9654b5cd6",
+ "exported": "2026-11-29T13:18:53Z",
  "chapters": [
   {
    "slug": "vorwort",
@@ -116,15 +116,6 @@
     {
      "type": "paragraph",
      "text": "**`מדות` Middos.** Im Haupttext um des Leseflusses willen als **Charaktereigenschaften** bzw. **Gefühlseigenschaften** wiedergegeben — in den Erläuterungen und bei den oberen *Sefiros* steht der Fachbegriff *Middos* für die Gemüts- und Gefühlsstufen als Gegenstück zum Verstand (*Mochin*)."
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wie man prüfen kann"
-    },
-    {
-     "type": "paragraph",
-     "text": "Neben jedem Satz der folgenden Abschnitte steht der hebräische Originaltext. Die Anmerkungen des Verfassers stehen in der Originalsprache am Ende des Bandes, die deutschen Anmerkungen an ihrer Stelle im Text; wo eine deutsche Anmerkung keine hebräische Vorlage hat, ist sie eine Zutat der englischen Ausgabe."
     }
    ],
    "footnotes": {
@@ -1577,16 +1568,16 @@
     },
     {
      "type": "commentary",
-     "text": "Die Erzählung von Rabbi Jekutiel Liepler illustriert in klassischer chassidischer Weise den soeben entwickelten Gedanken. Der Chassid bestand nicht auf »mehr Jahren« neben dem Segen des Alter Rebbe, sondern darauf, dass »Leben« überhaupt nur dort anfängt, wo G-ttlichkeit gesehen und gehört wird.\n\n»Bäurische Jahre« steht für das jiddische *pojerische Jorn*. *Pojer* heißt Bauer, doch *pojerisch* meint nicht den Bauernstand, sondern das **Grobe und Stumpfe** — so wie das Deutsche *bäurisch* (grob, ungeschliffen) von *bäuerlich* (zum Bauernstand gehörig) unterscheidet. Vom Landvolk ist also nicht die Rede, sondern von Jahren, die vergehen, ohne dass man G-ttlichkeit sieht und hört: »Augen haben sie und sehen nicht« (→ Anhang)."
+     "text": "Die Erzählung von Rabbi Jekutiel Liepler illustriert in klassischer chassidischer Weise den soeben entwickelten Gedanken. Der Chassid bestand nicht auf »mehr Jahren« neben dem Segen des Alter Rebbe, sondern darauf, dass »Leben« erst dort anfängt, wo G-ttlichkeit gesehen und gehört wird.\n\n»Bäurische Jahre« steht für das jiddische *pojerische Jorn*. *Pojer* heißt Bauer, doch *pojerisch* meint nicht den Bauernstand, sondern das **Grobe und Stumpfe** — so wie das Deutsche *bäurisch* (grob, ungeschliffen) von *bäuerlich* (zum Bauernstand gehörig) unterscheidet. Vom Landvolk ist also nicht die Rede, sondern von Jahren, die vergehen, ohne dass man G-ttlichkeit sieht und hört: »Augen haben sie und sehen nicht« (→ Anhang)."
     },
     {
      "type": "verse",
      "hebrew": "אַךְ הַבֵּיאוּר בָּזֶה, שֶׁתְּנָאוֹ שֶׁל הָרַב יְקוּתִיאֵל הָיָה לֹא **שֶׁיּוֹסִיפוּ** לוֹ בְּהַבְּרָכָה, כִּי אִם שֶׁהָאֲרִיכוּת יָמִים תִּהְיֶה מְצִיאוּת שֶׁל יְמֵי־חַיִּים. כִּי הָיָה מוּנָּח (אָפְּגֶעלֵייגְט) אֶצְלוֹ בְּפַשְׁטוּת שֶׁכָּל מְצִיאוּת הַחַיּוּת הוּא רְאִיַּית וּשְׁמִיעַת אֱלֹקוּת. וְלָכֵן הִתְנָה ”אָבֶּער נִיט מִיט פּוֹיעֶרְשֶׁע יָארְן”, כִּי יָמִים וְשָׁנִים שֶׁאֵין רוֹאִים וְשׁוֹמְעִים אֱלֹקוּת לֹא הָיוּ נֶחְשָׁבִים אֶצְלוֹ לִמְצִיאוּת כְּלָל, וְאַדְּרַבָּה – **מָאַס** בְּיָמִים וְשָׁנִים כָּאֵלּוּ].",
-     "german": "Die Erklärung jedoch ist: Reb Jekutiels Bedingung war nicht, dass der Segen **noch vergrößert** werde, sondern dass die langen Jahre überhaupt **wirkliche Lebenstage** seien. Denn für ihn stand schlicht fest, dass alles, was Leben wirklich ausmacht, im Schauen und Hören von G-ttlichkeit besteht. Darum die Bedingung »Aber nicht mit bäurischen Jahren«: Tage und Jahre, in denen man G-ttlichkeit nicht sieht und nicht hört, galten ihm überhaupt nicht als Wirklichkeit — im Gegenteil, er **verabscheute** solche Tage und Jahre.)"
+     "german": "Die Erklärung jedoch ist: Reb Jekutiels Bedingung war nicht, dass der Segen **noch vergrößert** werde, sondern dass die langen Jahre überhaupt **wirkliche Lebenstage** seien. Denn für ihn stand schlicht fest, dass alles, was Leben wirklich ausmacht, im Schauen und Hören von G-ttlichkeit besteht. Darum die Bedingung »Aber nicht mit bäurischen Jahren«: Tage und Jahre, in denen man G-ttlichkeit nicht sieht und nicht hört, galten ihm gar nicht als Wirklichkeit — im Gegenteil, er **verabscheute** solche Tage und Jahre.)"
     },
     {
      "type": "commentary",
-     "text": "Das scheinbare Paradox löst sich: Reb Jekutiel wollte nichts Zusätzliches — er wollte nur, dass das Gewährte überhaupt unter den Begriff »Leben« fällt. »Bäurische Jahre« sind für ihn kein kleineres Geschenk, sondern überhaupt kein Geschenk."
+     "text": "Das scheinbare Paradox löst sich: Reb Jekutiel wollte nichts Zusätzliches — er wollte nur, dass das Gewährte wirklich unter den Begriff »Leben« fällt. »Bäurische Jahre« sind für ihn kein kleineres Geschenk, sondern gar kein Geschenk."
     },
     {
      "type": "verse",
@@ -2026,7 +2017,7 @@
     {
      "type": "verse",
      "hebrew": "וְזֶהוּ מַה שֶּׁהַחֲזָרַת הַנְּשָׁמָה בָּאָה מִבְּחִינַת ”מֶלֶךְ חַי וְקַיָּים”: הַחֲזָרַת הַנְּשָׁמָה שֶׁבְּכָל בּוֹקֶר, הוּא עִנְיַן בְּרִיָּה **חֲדָשָׁה** (כַּנַ״ל סְעִיף י״ג), וְהַחִידּוּשׁ יֵשׁ מֵאַיִן, עִם הֱיוֹת שֶׁבְּפוֹעַל בָּא הוּא מִבְּחִינַת הַמַּלְכוּת דַּוְקָא (כִּי מִצַּד הַמִּדּוֹת שֶׁלְּמַעְלָה מִמִּדַּת הַמַּלְכוּת לֹא הָיָה מְצִיאוּת יֵשׁ כְּלָל), בְּכָל זֶה, הַכֹּחַ שֶׁבְּמַלְכוּת לְחַדֵּשׁ יֵשׁ מֵאַיִן הוּא דַוְקָא מֵעַצְמוּת אוֹר אֵין סוֹף <sup class=\"fn fn-he\"><a href=\"#fn-he-2\" id=\"ref-he-2\">קה</a></sup> שֶׁלְּמַעְלָה מִגֶּדֶר שַׁיָּיכוּת לָעוֹלָמוֹת, וּבְמֵילָא אֵינוֹ בְּהַגְּדָרִים דְּ”אַיִן” וְ”יֵשׁ”, וְלָכֵן בִּיכָלְתּוֹ לַעֲשׂוֹת אֶת הָ”אֵינוֹ” ”יֶשְׁנוֹ”. מַה שֶׁאֵין כֵּן בְּחִינַת הָאוֹר הַשַּׁיָּיךְ לָעוֹלָמוֹת, מוּגְדָּר הוּא כִּבְיָכוֹל בְּהַגְדָּרוֹת אֵלּוּ.",
-     "german": "Und dies ist die Bedeutung der Aussage, dass die Wiederkehr der Seele aus der Stufe »lebendiger und ewiger König« geschieht: Sie ist jeden Morgen die Erschaffung eines völlig **neuen** Geschöpfs (wie oben, Abschnitt XIII). Die Schöpfung *Jesch me-Ajin* wird zwar in der Wirkung gerade durch die *Malchus* vollzogen — denn von den *Middos* oberhalb der *Malchus* her gäbe es überhaupt keine eigenständige Wirklichkeit —, dennoch stammt die Kraft der *Malchus*, aus dem Nichts ein Etwas hervorzubringen, ausschließlich aus der Essenz des *Or Ejn Sof*, <sup class=\"fn fn-de\"><a href=\"#fn-de-2\" id=\"ref-de-2\">110</a></sup> die über dem Bereich des Weltbezugs steht. Folglich ist sie auch nicht an die Bestimmungen von »Nichts« und »Etwas« gebunden, und nur deshalb vermag sie, das Nicht-Seiende zum Seienden zu machen. Anders das Licht, das den Welten zugewandt ist: Es unterliegt gleichsam eben diesen Bestimmungen."
+     "german": "Und dies ist die Bedeutung der Aussage, dass die Wiederkehr der Seele aus der Stufe »lebendiger und ewiger König« geschieht: Sie ist jeden Morgen die Erschaffung eines völlig **neuen** Geschöpfs (wie oben, Abschnitt XIII). Die Schöpfung *Jesch me-Ajin* wird zwar in der Wirkung gerade durch die *Malchus* vollzogen — denn von den *Middos* oberhalb der *Malchus* her gäbe es keinerlei eigenständige Wirklichkeit —, dennoch stammt die Kraft der *Malchus*, aus dem Nichts ein Etwas hervorzubringen, ausschließlich aus der Essenz des *Or Ejn Sof*, <sup class=\"fn fn-de\"><a href=\"#fn-de-2\" id=\"ref-de-2\">110</a></sup> die über dem Bereich des Weltbezugs steht. Folglich ist sie auch nicht an die Bestimmungen von »Nichts« und »Etwas« gebunden, und nur deshalb vermag sie, das Nicht-Seiende zum Seienden zu machen. Anders das Licht, das den Welten zugewandt ist: Es unterliegt gleichsam eben diesen Bestimmungen."
     },
     {
      "type": "commentary",
@@ -2035,7 +2026,7 @@
     {
      "type": "verse",
      "hebrew": "וְהַכָּרָה זוֹ בָּאָה לְהָאָדָם מִצַּד בְּחִינַת הַיְחִידָה שֶׁבּוֹ. וּשְׁנֵי עִנְיָנִים בָּזֶה: (א) הַהַכָּרָה בְּעַצְמוּת אוֹר אֵין סוֹף אֶפְשָׁרִית רַק מִצַּד בְּחִינָה זוֹ שֶׁל הַנְּשָׁמָה הַמְיוּחֶדֶת בְּעַצְמוּתוֹ יִתְבָּרֵךְ (מַה שֶׁאֵין כֵּן ד׳ הַבְּחִינוֹת נֶפֶשׁ־רוּחַ־נְשָׁמָה־חַיָּה, שַׁיְּיכוּתָם הוּא לִבְחִינַת הָאֱלֹקוּת שֶׁבָּעוֹלָמוֹת). (ב) גַּם אֱמִיתִּית **הַהַכָּרָה** בְּהַחִידּוּשׁ דְּיֵשׁ מֵאַיִן, **שֶׁיַּכִּיר** (וְלֹא רַק שֶׁיָּבִין) שֶׁאֵין שׁוּם נְתִינַת מָקוֹם לְהַיֵּשׁ מִצַּד עַצְמוֹ וְכָל מְצִיאוּתוֹ הוּא מְחוּדָּשׁ מֵהָאֱלֹקוּת – הַמַּכְרִיחָה שֶׁהַחִידּוּשׁ בָּא מֵעַצְמוּת אוֹר אֵין סוֹף – בָּאָה מִצַּד בְּחִינַת הַיְחִידָה דַוְקָא, כַּנַ״ל סְעִיף י״ג.",
-     "german": "Und diese Erkenntnis gelangt zum Menschen durch die *Jechida* in ihm. Zweierlei ist dabei zu unterscheiden: (1) Die Erkenntnis der Essenz des *Or Ejn Sof* ist überhaupt nur durch jene Stufe der Seele möglich, die mit G-tt selbst vereint ist. (Die vier Stufen *Nefesch*–*Ruach*–*Neschama*–*Chaja* dagegen sind auf jene Stufe der G-ttlichkeit bezogen, die in den Welten ist.) (2) Auch die wahre **Erkenntnis** der Neuschöpfung aus dem Nichts kommt allein aus der *Jechida*, wie oben, Abschnitt XIII — dass man wirklich **erkennt** und nicht bloß versteht: Dem Seienden kommt von sich aus überhaupt kein eigener Bestand zu, und seine ganze Wirklichkeit wird von G-tt her neu geschaffen (woraus zwingend folgt, dass diese Neuschöpfung aus der Essenz des *Or Ejn Sof* stammt)."
+     "german": "Und diese Erkenntnis gelangt zum Menschen durch die *Jechida* in ihm. Zweierlei ist dabei zu unterscheiden: (1) Die Erkenntnis der Essenz des *Or Ejn Sof* ist allein durch jene Stufe der Seele möglich, die mit G-tt selbst vereint ist. (Die vier Stufen *Nefesch*–*Ruach*–*Neschama*–*Chaja* dagegen sind auf jene Stufe der G-ttlichkeit bezogen, die in den Welten ist.) (2) Auch die wahre **Erkenntnis** der Neuschöpfung aus dem Nichts kommt allein aus der *Jechida*, wie oben, Abschnitt XIII — dass man wirklich **erkennt** und nicht bloß versteht: Dem Seienden kommt von sich aus keinerlei eigener Bestand zu, und seine ganze Wirklichkeit wird von G-tt her neu geschaffen (woraus zwingend folgt, dass diese Neuschöpfung aus der Essenz des *Or Ejn Sof* stammt)."
     },
     {
      "type": "commentary",
@@ -2092,7 +2083,7 @@
     {
      "type": "verse",
      "hebrew": "הַכָּרַת הָאָדָם שֶׁהַחִידּוּשׁ יֵשׁ מֵאַיִן בָּא הוּא מֵעַצְמוּת אוֹר אֵין סוֹף שֶׁלְּמַעְלָה מֵעוֹלָמוֹת – הַבֵּיאוּר בְּחֵלֶק הַ”סּוֹד” שֶׁבְּמוֹדֶה אֲנִי – מְחַזֶּקֶת אֶת הַהַכָּרָה שֶׁכָּל הָעוֹלָמוֹת מִתְחַדְּשִׁים תָּמִיד **מֵאַיִן וְאֶפֶס** הַמּוּחְלָט <sup class=\"fn fn-he\"><a href=\"#fn-he-1\" id=\"ref-he-1\">קו</a></sup> – הַבֵּיאוּר בְּחֵלֶק הָ”רֶמֶז” שֶׁבְּמוֹדֶה אֲנִי. כִּי בְּאִם הִתְהַוּוּת הָעוֹלָמוֹת הָיְתָה עַל יְדֵי סְפִירַת הַמַּלְכוּת מִצַּד עַצְמָהּ, מִכֵּיוָן שֶׁהָעוֹלָמוֹת תּוֹפְסִים מָקוֹם לְגַבָּהּ, לֹא הָיָה אָז הִתְחַדְּשׁוּת **בְּכָל עִיקַּר** מְצִיאוּתָם (כִּי אִם עַל דֶּרֶךְ וְדוּגְמַת מַה שֶּׁהַנְּשָׁמָה מְחַיָּה אֶת הַגּוּף, שֶׁגַּם בְּלִי הַחַיּוּת שֶׁמֵּהַנְּשָׁמָה, יֵשׁ לוֹ מְצִיאוּת <sup class=\"fn fn-he\"><a href=\"#fn-he-2\" id=\"ref-he-2\">קז</a></sup>), אֲבָל מִכֵּיוָן שֶׁהַהִתְהַוּוּת הִיא מֵעַצְמוּת אוֹר אֵין סוֹף בָּרוּךְ הוּא – שֶׁאֵין הָעוֹלָמוֹת תּוֹפְסִים מָקוֹם לְגַבֵּיהּ כְּלָל, הֲרֵי אֵין שׁוּם נְתִינַת מָקוֹם לְכָל עִנְיָנָם, וְכָל **עִיקַּר** מְצִיאוּתָם מִתְחַדֶּשֶׁת מֵאוֹר אֵין סוֹף בָּרוּךְ הוּא.",
-     "german": "Die Erkenntnis des Menschen, dass die Schöpfung *Jesch me-Ajin* aus der Essenz des *Or Ejn Sof* hervorgeht, das über allen Welten steht — die Erklärung des *Sod*-Teils im Mode ani — stärkt die Erkenntnis, dass alle Welten beständig aus **dem völligen, absoluten Nichts** <sup class=\"fn fn-de\"><a href=\"#fn-de-1\" id=\"ref-de-1\">111</a></sup> erneuert werden — und das ist die Erklärung des *Remes*-Teils im Mode ani. Denn würden die Welten allein durch die Sefira *Malchus* ins Dasein gerufen, so wäre — weil die Welten *Malchus* gegenüber ins Gewicht fallen — keine Erneuerung **ihrer ganzen Wirklichkeit** möglich (es wäre nur so, wie die Seele den Körper belebt: auch ohne das Leben, das von der Seele kommt, besäße der Körper noch eine eigene Wirklichkeit <sup class=\"fn fn-de\"><a href=\"#fn-de-2\" id=\"ref-de-2\">112</a></sup>). Da aber die Hervorbringung der Welten aus der Essenz des *Or Ejn Sof*, gepriesen sei Er, geschieht — vor der die Welten überhaupt nicht ins Gewicht fallen —, hat ihr ganzes Dasein überhaupt keinen eigenen Bestand, und ihre **ganze** Wirklichkeit wird in jedem Augenblick aus dem Lichte des *Ejn Sof* aufs Neue erschaffen."
+     "german": "Die Erkenntnis des Menschen, dass die Schöpfung *Jesch me-Ajin* aus der Essenz des *Or Ejn Sof* hervorgeht, das über allen Welten steht — die Erklärung des *Sod*-Teils im Mode ani — stärkt die Erkenntnis, dass alle Welten beständig aus **dem völligen, absoluten Nichts** <sup class=\"fn fn-de\"><a href=\"#fn-de-1\" id=\"ref-de-1\">111</a></sup> erneuert werden — und das ist die Erklärung des *Remes*-Teils im Mode ani. Denn würden die Welten allein durch die Sefira *Malchus* ins Dasein gerufen, so wäre — weil die Welten *Malchus* gegenüber ins Gewicht fallen — keine Erneuerung **ihrer ganzen Wirklichkeit** möglich (es wäre nur so, wie die Seele den Körper belebt: auch ohne das Leben, das von der Seele kommt, besäße der Körper noch eine eigene Wirklichkeit <sup class=\"fn fn-de\"><a href=\"#fn-de-2\" id=\"ref-de-2\">112</a></sup>). Da aber die Hervorbringung der Welten aus der Essenz des *Or Ejn Sof*, gepriesen sei Er, geschieht — vor der die Welten gar nicht ins Gewicht fallen —, hat ihr ganzes Dasein keinerlei eigenen Bestand, und ihre **ganze** Wirklichkeit wird in jedem Augenblick aus dem Lichte des *Ejn Sof* aufs Neue erschaffen."
     },
     {
      "type": "commentary",
@@ -2101,11 +2092,11 @@
     {
      "type": "verse",
      "hebrew": "וּבְמֵילָא בָּא הוּא לְהַכָּרַת הָאַחְדּוּת בְּאוֹפֶן שֶׁ”אֵין עוֹד מִלְּבַדּוֹ”, שֶׁכָּל הָעוֹלָמוֹת ”הֵן אַיִן וְאֶפֶס מַמָּשׁ לְגַבֵּי הַקָּדוֹשׁ בָּרוּךְ הוּא וְאֵינָן נִקְרָאוֹת בְּשֵׁם כְּלָל אֲפִילוּ בְּשֵׁם עוֹד שֶׁהוּא לְשׁוֹן טָפֵל” <sup class=\"fn fn-he\"><a href=\"#fn-he-3\" id=\"ref-he-3\">קח</a></sup>. וּמִכֵּיוָן שֶׁכֵּן, הֲרֵי נִרְגָּשׁ אֶצְלוֹ בִּפְשִׁיטוּת, שֶׁחַיּוּת בְּשָׂרִי אֵינוֹ שׁוּם מְצִיאוּת כְּלָל (גַּם לֹא מְצִיאוּת בְּדֶרֶךְ טָפֵל), וּ”מְצִיאוּת” הִיא רַק – הִתְקַשְּׁרוּת בֵּאלֹקוּת, וְכַנַ״ל בְּבֵיאוּר הַחֲסִידוּת בְּחֵלֶק הַ”פְּשַׁט” שֶׁבְּמוֹדֶה אֲנִי.",
-     "german": "Und folglich gelangt der Mensch zur Erkenntnis der Einheit G-ttes in jenem Sinne, dass »nichts außer Ihm ist«, dass alle Welten »wahrhaft nichts und nichtig gegenüber dem Heiligen, gepriesen sei Er, sind und mit keinerlei Namen genannt werden können — nicht einmal mit dem Namen *Od* (›außer‹), der ein Ausdruck untergeordneter Beigabe ist«. <sup class=\"fn fn-de\"><a href=\"#fn-de-3\" id=\"ref-de-3\">113</a></sup> Und weil dies so ist, empfindet er es als selbstverständlich, dass das leibliche Leben überhaupt keine Wirklichkeit besitzt (auch keine Wirklichkeit im Sinne eines Untergeordneten), und dass »Wirklichkeit« einzig in der Verbundenheit mit der G-ttlichkeit besteht — und dies ist die chassidische Erklärung des *Pschat*-Teils im Mode ani, wie früher dargelegt."
+     "german": "Und folglich gelangt der Mensch zur Erkenntnis der Einheit G-ttes in jenem Sinne, dass »nichts außer Ihm ist«, dass alle Welten »wahrhaft nichts und nichtig gegenüber dem Heiligen, gepriesen sei Er, sind und mit keinerlei Namen genannt werden können — nicht einmal mit dem Namen *Od* (›außer‹), der ein Ausdruck untergeordneter Beigabe ist«. <sup class=\"fn fn-de\"><a href=\"#fn-de-3\" id=\"ref-de-3\">113</a></sup> Und weil dies so ist, empfindet er es als selbstverständlich, dass das leibliche Leben gar keine Wirklichkeit besitzt (auch keine Wirklichkeit im Sinne eines Untergeordneten), und dass »Wirklichkeit« einzig in der Verbundenheit mit der G-ttlichkeit besteht — und dies ist die chassidische Erklärung des *Pschat*-Teils im Mode ani, wie früher dargelegt."
     },
     {
      "type": "commentary",
-     "text": "Nun schließt sich der Bogen zum *Pschat*-Teil: Wer wirklich erkannt hat, dass die Welt in jedem Augenblick aus G-tt selbst neu hervorgebracht wird, der spürt auch ohne weiteres, dass sein eigenes leibliches Leben kein eigenständiges Etwas ist. Der Dank des *Pschat* — »dass Du mir meine Seele zurückgegeben hast« — ist dann keine bloße Höflichkeitsformel mehr, sondern wird zur unmittelbaren Wahrnehmung: Mein Leben *ist* überhaupt nichts anderes als die Verbundenheit mit G-tt."
+     "text": "Nun schließt sich der Bogen zum *Pschat*-Teil: Wer wirklich erkannt hat, dass die Welt in jedem Augenblick aus G-tt selbst neu hervorgebracht wird, der spürt auch ohne weiteres, dass sein eigenes leibliches Leben kein eigenständiges Etwas ist. Der Dank des *Pschat* — »dass Du mir meine Seele zurückgegeben hast« — ist dann keine bloße Höflichkeitsformel mehr, sondern wird zur unmittelbaren Wahrnehmung: Mein Leben *ist* nichts anderes als die Verbundenheit mit G-tt."
     },
     {
      "type": "verse",
@@ -2179,7 +2170,7 @@
     {
      "type": "verse",
      "hebrew": "בְּעִנְיַן הַסְּפִירוֹת – חֵלֶק הַ”סּוֹד”: גַּם בְּחִינַת הַמַּלְכוּת עַצְמָהּ מְיוּחֶדֶת עִם סְפִירַת הַיְסוֹד, עַד שֶׁנַּעֲשִׂים לְעִנְיָן אֶחָד – ”מֶלֶךְ חַי וְקַיָּים”. וּבְמֵילָא עִנְיַן הָאַחְדּוּת שֶׁ”אֵין עוֹד מִלְּבַדּוֹ” אֵינוֹ שֶׁלֹּא יֶשְׁנָה מְצִיאוּת הָעוֹלָמוֹת, כִּי אִם שֶׁגַּם הָעוֹלָמוֹת עַצְמָם כְּמוֹ שֶׁהֵם נִמְצָאִים בִּמְצִיאוּתָם (וּמוּגְדָּרִים בְּגֶדֶר זְמַן וּמָקוֹם) מְיוּחָדִים הֵם בְּתַכְלִית הַיִּחוּד בְּעַצְמוּת אוֹר אֵין סוֹף בָּרוּךְ הוּא.",
-     "german": "In Bezug auf die *Sefiros* — den *Sod*-Teil: Auch die Sefira *Malchus* selbst ist mit der Sefira *Jessod* vereinigt, bis beide zu einer einzigen Sache werden — »lebendiger und ewiger König«. Folglich bedeutet die Aussage, dass »nichts außer Ihm ist«, nicht, dass die Welten überhaupt keine Wirklichkeit hätten, sondern dass auch die Welten selbst, wie sie in ihrer Wirklichkeit vorgefunden werden — und durch die Grenzen von Zeit und Raum bestimmt sind —, in vollkommener Einheit mit der Essenz des *Or Ejn Sof*, gepriesen sei Er, vereinigt sind."
+     "german": "In Bezug auf die *Sefiros* — den *Sod*-Teil: Auch die Sefira *Malchus* selbst ist mit der Sefira *Jessod* vereinigt, bis beide zu einer einzigen Sache werden — »lebendiger und ewiger König«. Folglich bedeutet die Aussage, dass »nichts außer Ihm ist«, nicht, dass die Welten gar keine Wirklichkeit hätten, sondern dass auch die Welten selbst, wie sie in ihrer Wirklichkeit vorgefunden werden — und durch die Grenzen von Zeit und Raum bestimmt sind —, in vollkommener Einheit mit der Essenz des *Or Ejn Sof*, gepriesen sei Er, vereinigt sind."
     },
     {
      "type": "commentary",

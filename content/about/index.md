@@ -12,7 +12,7 @@ This blog reflects the two sides of my professional life:
 
 **As a Teacher** — Jewish learning and teaching in the German-speaking world. Chassidic philosophy, Tora, Halacha. Weekly Shiurim, monthly student Shabbat, translation projects.
 
-Both sides share the same drive: making complex things accessible.
+Both sides share the same drive: making complex things accessible – impact with core values.
 
 ## Links
 

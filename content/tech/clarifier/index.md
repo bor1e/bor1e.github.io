@@ -11,26 +11,72 @@ personas: ["tech"]
 
 > *Komplexe Probleme verschwinden nicht durch mehr Meetings. Man überbrückt sie durch Klarheit.*
 
-## TL;DR — Die größten Vorteile & der Value Stream
-
-AI und Spec-Driven Development haben das Schreiben von Specs und Code auf Minuten verkürzt. Der eigentliche Engpass liegt heute **zwischen Spec und Entscheidung** — bei Wartezeiten, Medienbrüchen und fehlendem Git-Zugang im Fachbereich. **Clarifier** schließt genau diesen Wertstrom in einem geschlossenen Kreislauf ohne Server, Login oder Copy-Paste:
-
-```mermaid
-flowchart LR
-    A["1. Dev-Spec\n(Markdown / Spec Kit / OpenSpec)"] -->|"0 Server · 76–109 KB"| B["2. 1 Offline-HTML\n(Workshop- / Solo-Modus)"]
-    B -->|"1 Entscheider (A) · 2–4 Optionen\nFakten ≠ Vorschlag · mootWhen"| C["3. Fach-Entscheidungen\n(ohne Git & Terminal)"]
-    C -->|"CLR1:-Code / HTML\nmerge-answers"| D["4. Spec-Patch\n(0 offene Punkte)"]
-```
-
-| Hebel im Value Stream | Warum der klassische Weg bremst (Evidenz) | Was Clarifier konkret ändert |
-|---|---|---|
-| **1. Wartezeit statt Tippzeit kürzen** | In typischen Enterprise-Pipelines entfallen **85–95 % der Durchlaufzeit auf Wartezeiten** (5–15 % Flow Efficiency, Planview/Kersten; ~50 % Backlog-Wartezeit in der Pipeline bei [Bin Ali et al., 2015](https://doi.org/10.1016/j.infsof.2015.08.005)). Bei 10–15 % Flow Efficiency wirkt halbierte Wartezeit **6× bis 9× stärker** auf die Gesamt-Durchlaufzeit als doppelte Coding-Geschwindigkeit. | Komprimiert asynchrone Rückfrage-Schleifen und Warteschlangen zwischen Dev-Spec und Fachbereich auf einen direkt entscheidbaren Klärungsstand. |
-| **2. Git-/Terminal-Lücke schließen** | SDD-Workflows erzeugen in Minuten lange Markdown-Specs, lassen Fachrollen aber außen vor ([Birgitta Böckeler / MartinFowler.com, 2025](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html); [Thoughtworks Radar, 2026](https://www.thoughtworks.com/radar/techniques/ai-driven-documentation-sprawl): *AI-driven documentation sprawl*). | Verpackt offene Punkte in **eine 76–109 KB Offline-HTML-Datei** (0 Runtime-Dependencies, 0 Login) — sofort nutzbar für PO, BA, Fachbereich und Legal im Browser. |
-| **3. Klarheit statt Verantwortungsdiffusion** | In der NaPiRE-Studie über 228 Unternehmen sind **unvollständige Anforderungen (48 %)** und **Kommunikationsbrüche mit der Fachseite (41 %)** die Top-2-Probleme ([Méndez Fernández et al., 2017](https://arxiv.org/abs/1611.10288)); laut [PMI (2014)](https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pulse/requirements-management.pdf) scheitern **47 %** erfolgloser Projekte an schwachem Requirements Management. Zudem melden **85 %** der Unternehmen in Bains RAPID-Studie (Rogers & Blenko, *HBR* 2006) Blockaden durch unklare Entscheidungsrollen. | **Genau ein Entscheider (`A`)** pro Frage, **2–4 geschlossene Optionen** mit begründetem Vorschlag (baut Choice Overload ab, [Chernev et al., 2015](https://doi.org/10.1016/j.jcps.2014.08.002)) und automatisches Ausblenden hinfälliger Folgefragen (`mootWhen`). Im `Steuerbox`-Fall: von gefühlten 40 IT-Fragen auf **9 echte Fachbereichs-Entscheidungen** (35/40 vorstrukturiert). |
-| **4. Fakten von Design trennen** | Vermischt man prüfbare Fakten mit Design-Präferenzen, raten Menschen wie LLMs (epistemische Trennung von Fakten- vs. Wertprämissen nach Herbert Simon, 1947). | Strikte Trennung in **Vorschlag** vs. **Faktenfrage** (ohne geratene Option) — mit einem Klick filterbar für gezielte Fach-Rückfragen. |
-| **5. Kein „Stille Post“-Verlust im Rückweg** | **71 %** der Führungskräfte halten Meetings für unproduktiv (Perlow et al., *HBR* 2017); Feldstudien belegen systematischen Kontextverlust an Übergabegrenzen ([Curtis, Krasner & Iscoe, *CACM* 1988](https://doi.org/10.1145/50087.50089)). | Deterministischer Rückweg per **gespeicherter HTML-Datei** oder kompaktem **`CLR1:`-Code** in `merge-answers` (inkl. Konflikterkennung und GitHub-Spec-Kit-Hook) — ohne manuelles Abtippen aus Protokollen. |
-
----
+<section class="tldr-block" aria-labelledby="tldr-heading">
+  <h2 id="tldr-heading">TL;DR: Vom Engpass zum geschlossenen Value Stream</h2>
+  <p class="tldr-intro">AI und Spec-Driven Development verkürzen das Schreiben von Specs und Code auf Minuten. Der eigentliche Engpass liegt heute zwischen Spec und Entscheidung: bei Wartezeiten, Medienbrüchen und fehlendem Git-Zugang im Fachbereich. Clarifier schließt diesen Wertstrom ohne Server, Login oder Copy-Paste.</p>
+  <div class="value-stream" role="list" aria-label="Clarifier Value Stream in vier Schritten">
+    <div class="vs-step" role="listitem">
+      <span class="vs-num">1</span>
+      <span class="vs-title">Dev-Spec</span>
+      <span class="vs-meta">Markdown, Spec Kit oder OpenSpec</span>
+    </div>
+    <div class="vs-arrow" aria-hidden="true">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </div>
+    <div class="vs-step" role="listitem">
+      <span class="vs-num">2</span>
+      <span class="vs-title">Offline-HTML</span>
+      <span class="vs-meta">1 Datei (76–109 KB), 0 Server, 0 Login</span>
+    </div>
+    <div class="vs-arrow" aria-hidden="true">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </div>
+    <div class="vs-step" role="listitem">
+      <span class="vs-num">3</span>
+      <span class="vs-title">Entscheidungen</span>
+      <span class="vs-meta">1 Entscheider (A), 2–4 Optionen, mootWhen</span>
+    </div>
+    <div class="vs-arrow" aria-hidden="true">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </div>
+    <div class="vs-step vs-step--end" role="listitem">
+      <span class="vs-num">4</span>
+      <span class="vs-title">Spec-Patch</span>
+      <span class="vs-meta">CLR1-Merge, 0 offene Punkte</span>
+    </div>
+  </div>
+  <ul class="tldr-levers">
+    <li class="tldr-lever">
+      <div class="tldr-metric">6× bis 9× Hebel<span class="tldr-metric-sub">Wartezeit vs. Coding</span></div>
+      <div class="tldr-body"><strong>Wartezeit statt Tippzeit kürzen</strong>In typischen Enterprise-Pipelines entfallen 85–95 % der Durchlaufzeit auf Wartezeiten. Clarifier komprimiert Rückfrage-Schleifen zwischen Dev-Spec und Fachbereich statt nur Code schneller zu generieren.</div>
+    </li>
+    <li class="tldr-lever">
+      <div class="tldr-metric">76–109 KB<span class="tldr-metric-sub">0 Server · 0 Login</span></div>
+      <div class="tldr-body"><strong>Die Git- und Terminal-Lücke schließen</strong>PO, BA, Fachbereich und Legal klären offene Punkte direkt im Browser, ohne Repository-Zugang oder lange Markdown-Diffs.</div>
+    </li>
+    <li class="tldr-lever">
+      <div class="tldr-metric">40 → 9 Fragen<span class="tldr-metric-sub">Steuerbox-Praxisfall</span></div>
+      <div class="tldr-body"><strong>Klarheit statt Verantwortungsdiffusion</strong>Genau ein Entscheider (<code>A</code>) pro Frage, 2 bis 4 geschlossene Optionen mit begründetem Vorschlag (35/40 vorstrukturiert) und automatisches Ausblenden hinfälliger Folgefragen (<code>mootWhen</code>).</div>
+    </li>
+    <li class="tldr-lever">
+      <div class="tldr-metric">Fakten ≠ Design<span class="tldr-metric-sub">Kein Raten bei Fakten</span></div>
+      <div class="tldr-body"><strong>Prüfbare Fakten sauber von Vorschlägen trennen</strong>Architektur-Entscheidungen tragen einen begründeten Vorschlag; echte Faktenfragen bleiben bewusst ohne geratene Antwort und sind mit einem Klick filterbar.</div>
+    </li>
+    <li class="tldr-lever">
+      <div class="tldr-metric">0 Copy-Paste<span class="tldr-metric-sub">Deterministischer Merge</span></div>
+      <div class="tldr-body"><strong>Kein „Stille Post“-Verlust im Rückweg</strong>Antworten fließen per gespeicherter HTML-Datei oder kompaktem <code>CLR1:</code>-Code über <code>merge-answers</code> (mit Konflikterkennung und GitHub-Spec-Kit-Hook) direkt zurück in die Spec.</div>
+    </li>
+  </ul>
+  <details class="tldr-sources">
+    <summary>Quellen &amp; empirische Grundlagen anzeigen</summary>
+    <ul>
+      <li><strong>Flow Efficiency &amp; Wartezeit-Hebel:</strong> Planview/Kersten (5–15 % Flow Efficiency in Enterprise-Pipelines; halbierte Wartezeit wirkt 6× bis 9× stärker als doppelte Coding-Geschwindigkeit) sowie industrielle VSM-Simulationen bei Ericsson (<a href="https://doi.org/10.1016/j.infsof.2015.08.005">Bin Ali, Petersen &amp; de França, 2015</a>: ~50 % Backlog-Wartezeit).</li>
+      <li><strong>SDD &amp; Markdown-Engpass:</strong> <a href="https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html">Birgitta Böckeler (MartinFowler.com, 2025)</a> zu Markdown-Review-Müdigkeit und fehlender Stakeholder-Einbindung; <a href="https://www.thoughtworks.com/radar/techniques/ai-driven-documentation-sprawl">Thoughtworks Technology Radar (2026)</a> zu <em>AI-driven documentation sprawl</em>.</li>
+      <li><strong>Anforderungen, Rollen &amp; Choice Overload:</strong> NaPiRE-Studie über 228 Unternehmen (<a href="https://arxiv.org/abs/1611.10288">Méndez Fernández et al., 2017</a>: 48 % unvollständige Anforderungen, 41 % Kommunikationsbrüche als häufigster Abbruchgrund), <a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pulse/requirements-management.pdf">PMI (2014)</a> (47 % gescheiterter Projekte), Bain RAPID (Rogers &amp; Blenko, <em>HBR</em> 2006: 85 % Entscheidungsblockaden durch unklare Rollen) und <a href="https://doi.org/10.1016/j.jcps.2014.08.002">Chernev et al. (2015)</a> zu Choice Overload.</li>
+      <li><strong>Fakten vs. Design &amp; Übergabeverlust:</strong> Epistemische Trennung von Fakten- und Wertprämissen (Herbert Simon, 1947); Meeting-Ineffizienz (Perlow et al., <em>HBR</em> 2017: 71 % halten Meetings für unproduktiv) und Kontextverlust an Übergabegrenzen (<a href="https://doi.org/10.1145/50087.50089">Curtis, Krasner &amp; Iscoe, <em>CACM</em> 1988</a>).</li>
+    </ul>
+  </details>
+</section>
 
 Die Spec steht. Das Dev-Team oder ein AI-Agent hat geliefert. Und mitten im Dokument stehen zwanzig offene Punkte.
 

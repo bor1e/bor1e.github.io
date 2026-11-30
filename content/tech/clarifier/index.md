@@ -1,6 +1,7 @@
 ---
 title: "Clarifier — Komplexe Probleme durch Klarheit überbrücken"
 date: 2026-11-29
+lastmod: 2026-11-30
 draft: false
 description: "AI und Dev liefern Spezifikationen in Minuten — doch die fehlenden Fachantworten stecken außerhalb von Git. Wie Clarifier eine einzige Offline-HTML-Datei als Brücke für BA, Requirements Engineer und PO baut."
 tags: ["ai", "requirements-engineering", "process", "product-ownership", "spec-driven-development"]
@@ -9,6 +10,27 @@ personas: ["tech"]
 ---
 
 > *Komplexe Probleme verschwinden nicht durch mehr Meetings. Man überbrückt sie durch Klarheit.*
+
+## TL;DR — Die größten Vorteile & der Value Stream
+
+AI und Spec-Driven Development haben das Schreiben von Specs und Code auf Minuten verkürzt. Der eigentliche Engpass liegt heute **zwischen Spec und Entscheidung** — bei Wartezeiten, Medienbrüchen und fehlendem Git-Zugang im Fachbereich. **Clarifier** schließt genau diesen Wertstrom in einem geschlossenen Kreislauf ohne Server, Login oder Copy-Paste:
+
+```mermaid
+flowchart LR
+    A["1. Dev-Spec\n(Markdown / Spec Kit / OpenSpec)"] -->|"0 Server · 76–109 KB"| B["2. 1 Offline-HTML\n(Workshop- / Solo-Modus)"]
+    B -->|"1 Entscheider (A) · 2–4 Optionen\nFakten ≠ Vorschlag · mootWhen"| C["3. Fach-Entscheidungen\n(ohne Git & Terminal)"]
+    C -->|"CLR1:-Code / HTML\nmerge-answers"| D["4. Spec-Patch\n(0 offene Punkte)"]
+```
+
+| Hebel im Value Stream | Warum der klassische Weg bremst (Evidenz) | Was Clarifier konkret ändert |
+|---|---|---|
+| **1. Wartezeit statt Tippzeit kürzen** | In typischen Enterprise-Pipelines entfallen **85–95 % der Durchlaufzeit auf Wartezeiten** (5–15 % Flow Efficiency, Planview/Kersten; ~50 % Backlog-Wartezeit in der Pipeline bei [Bin Ali et al., 2015](https://doi.org/10.1016/j.infsof.2015.08.005)). Bei 10–15 % Flow Efficiency wirkt halbierte Wartezeit **6× bis 9× stärker** auf die Gesamt-Durchlaufzeit als doppelte Coding-Geschwindigkeit. | Komprimiert asynchrone Rückfrage-Schleifen und Warteschlangen zwischen Dev-Spec und Fachbereich auf einen direkt entscheidbaren Klärungsstand. |
+| **2. Git-/Terminal-Lücke schließen** | SDD-Workflows erzeugen in Minuten lange Markdown-Specs, lassen Fachrollen aber außen vor ([Birgitta Böckeler / MartinFowler.com, 2025](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html); [Thoughtworks Radar, 2026](https://www.thoughtworks.com/radar/techniques/ai-driven-documentation-sprawl): *AI-driven documentation sprawl*). | Verpackt offene Punkte in **eine 76–109 KB Offline-HTML-Datei** (0 Runtime-Dependencies, 0 Login) — sofort nutzbar für PO, BA, Fachbereich und Legal im Browser. |
+| **3. Klarheit statt Verantwortungsdiffusion** | In der NaPiRE-Studie über 228 Unternehmen sind **unvollständige Anforderungen (48 %)** und **Kommunikationsbrüche mit der Fachseite (41 %)** die Top-2-Probleme ([Méndez Fernández et al., 2017](https://arxiv.org/abs/1611.10288)); laut [PMI (2014)](https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pulse/requirements-management.pdf) scheitern **47 %** erfolgloser Projekte an schwachem Requirements Management. Zudem melden **85 %** der Unternehmen in Bains RAPID-Studie (Rogers & Blenko, *HBR* 2006) Blockaden durch unklare Entscheidungsrollen. | **Genau ein Entscheider (`A`)** pro Frage, **2–4 geschlossene Optionen** mit begründetem Vorschlag (baut Choice Overload ab, [Chernev et al., 2015](https://doi.org/10.1016/j.jcps.2014.08.002)) und automatisches Ausblenden hinfälliger Folgefragen (`mootWhen`). Im `Steuerbox`-Fall: von gefühlten 40 IT-Fragen auf **9 echte Fachbereichs-Entscheidungen** (35/40 vorstrukturiert). |
+| **4. Fakten von Design trennen** | Vermischt man prüfbare Fakten mit Design-Präferenzen, raten Menschen wie LLMs (epistemische Trennung von Fakten- vs. Wertprämissen nach Herbert Simon, 1947). | Strikte Trennung in **Vorschlag** vs. **Faktenfrage** (ohne geratene Option) — mit einem Klick filterbar für gezielte Fach-Rückfragen. |
+| **5. Kein „Stille Post“-Verlust im Rückweg** | **71 %** der Führungskräfte halten Meetings für unproduktiv (Perlow et al., *HBR* 2017); Feldstudien belegen systematischen Kontextverlust an Übergabegrenzen ([Curtis, Krasner & Iscoe, *CACM* 1988](https://doi.org/10.1145/50087.50089)). | Deterministischer Rückweg per **gespeicherter HTML-Datei** oder kompaktem **`CLR1:`-Code** in `merge-answers` (inkl. Konflikterkennung und GitHub-Spec-Kit-Hook) — ohne manuelles Abtippen aus Protokollen. |
+
+---
 
 Die Spec steht. Das Dev-Team oder ein AI-Agent hat geliefert. Und mitten im Dokument stehen zwanzig offene Punkte.
 

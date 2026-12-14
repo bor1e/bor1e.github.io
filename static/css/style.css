@@ -321,23 +321,41 @@ img { max-width: 100%; height: auto; }
 
 .value-stream {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: stretch;
-  gap: 0.45rem;
+  gap: 0.6rem;
   margin: 1.25rem 0 1.65rem;
 }
 .vs-step {
   background: var(--tech-bg);
   border: 1px solid var(--tech-accent-light);
   border-radius: 6px;
-  padding: 0.8rem 0.85rem;
+  padding: 0.85rem 0.95rem;
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.25rem;
 }
-.vs-step--end {
-  background: #e8f0fe;
-  border-color: #93c5fd;
+.vs-step--business {
+  background: #ffffff;
+  border: 2px solid var(--tech-accent);
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.08);
+}
+
+.prereq-box {
+  background: var(--tech-bg);
+  border: 1px solid var(--tech-accent-light);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.4rem;
+  margin: 1.5rem 0 2rem;
+}
+.post-content .prereq-box h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+.post-content .prereq-box p:last-child,
+.post-content .prereq-box ul:last-child {
+  margin-bottom: 0;
 }
 .vs-num {
   font-size: 0.8125rem;
